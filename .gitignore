@@ -3,7 +3,6 @@ datasets/
 data/
 images/
 labels/
-runs/
 exp*/
 output_*.png
 output_*.jpg
