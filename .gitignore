@@ -1,0 +1,28 @@
+# === DATASETS & RESULTS ===
+datasets/
+data/
+images/
+labels/
+runs/
+exp*/
+output_*.png
+output_*.jpg
+*_out*.png
+*_out*.jpg
+test*.jpg
+test*.png
+uni*.png
+uni*.jpg
+
+# === YOLO WEIGHTS ===
+
+# === PYTHON ===
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# === OS ===
+.DS_Store
+Thumbs.db
